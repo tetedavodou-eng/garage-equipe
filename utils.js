@@ -5,6 +5,7 @@ export const decrire = (v) => `${v.marque} ${v.modele} (${v.annee})`;
 export const formaterPrix = (prix) => `${prix} €`;
 
 // === Statistiques (personne A) ===
+export const statistiques = (liste) => { total , disponibles, valeurStock};
 
 
 export const prixMoyen = (liste) =>
